@@ -1,0 +1,14 @@
+type: tile
+grid_options:
+  columns: 6
+  rows: 1
+visibility:
+  - condition: state
+    state_not: running
+entity: sensor.servermon_status
+name: ServerMon
+icon: ""
+vertical: false
+tap_action:
+  action: none
+features_position: bottom

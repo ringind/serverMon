@@ -1,0 +1,8 @@
+# Rest Sensor for shelly script serverMon (running on 192.168.178.136)
+# monitoring Openmediavault on ProxmoxVE
+rest:
+  - resource: "http://192.168.178.136/rpc/Script.GetStatus?id=1"
+    scan_interval: 60
+    sensor:
+      - name: "serverMon Status"
+        value_template: "{{ 'running' if value_json.running else 'stopped' }}"

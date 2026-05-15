@@ -1,0 +1,15 @@
+alias: 0Global - serverMon läuft nicht mehr => Nachricht
+description: ""
+triggers:
+  - trigger: state
+    entity_id:
+      - sensor.servermon_status
+    to:
+      - stopped
+conditions: []
+actions:
+  - action: notify.notify
+    metadata: {}
+    data:
+      message: serverMon läuft nicht mehr. Bitte prüfen
+mode: single
